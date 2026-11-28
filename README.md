@@ -8,6 +8,16 @@ An interactive 3D model of a university classroom floor that simulates emergenci
 
 **Status:** in progress (Computer Graphics final project). Dimensions are estimated, not measured, and the avatars are placeholders. **It is not a safety certification.** The interface and the documents in `docs/` are in Spanish.
 
+## Screenshots
+
+**Inspector: picking and the pipeline stages of a point**
+
+![Inspector: picking and the pipeline stages of a point](docs/img/inspector.jpg)
+
+**Top camera during a fire**
+
+![Top camera during a fire](docs/img/top-view.jpg)
+
 ## Features
 
 - **Rendering:** five cameras, Blinn-Phong lighting, shadows, normal mapping, SSAO, transparency, fire and smoke.

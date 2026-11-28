@@ -8,6 +8,16 @@ Proyecto final de Computación Gráfica (UNT, 2026-II). Gemelo digital interacti
 
 Documentación: [arquitectura](docs/ARCHITECTURE.md), [simulación](docs/SIMULATION.md), [órdenes](docs/COMMANDS.md), [voz](docs/VOICE.md), [avatares](docs/AVATARS.md), [pruebas](docs/TESTING.md), [privacidad](docs/PRIVACY.md) y [licencias de recursos](docs/ASSETS_LICENSES.md).
 
+## Capturas
+
+**Inspector: picking y las etapas del pipeline de un punto**
+
+![Inspector: picking y las etapas del pipeline de un punto](docs/img/inspector.jpg)
+
+**Cámara cenital durante un incendio**
+
+![Cámara cenital durante un incendio](docs/img/top-view.jpg)
+
 ## Estado
 
 Abre el tercer piso del pool de aulas (bloque principal, tres escaleras) con **medidas estimadas** (no medidas): texturas sacadas de fotos propias o generadas, cinco cámaras, luces Blinn-Phong, colisión de la cámara libre, inspector y picking, gizmos, rutas con A* y Dijkstra, agentes animados con esqueleto y skinning, tres emergencias, registro en CSV, órdenes escritas y por voz local (Whisper, Ollama, Piper) con movimiento de labios. Los cuatro avatares son **provisionales**, hechos por código, hasta capturar personas reales. Faltan: medidas reales, fotos de interiores, avatares reales y pruebas con micrófono y 3 hablantes.
