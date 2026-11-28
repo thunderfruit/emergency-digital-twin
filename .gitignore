@@ -1,0 +1,8 @@
+build/
+cmake-build-*/
+.idea/
+.env
+data/captures/
+data/transcripts/
+external/
+.superpowers/

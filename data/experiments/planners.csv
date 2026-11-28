@@ -1,0 +1,21 @@
+room,planner,length_m,expanded_nodes,microseconds
+Aula 306,dijkstra,15.0175,52,2.90624
+Aula 306,astar,15.0175,32,2.89604
+Aula 305,dijkstra,27.4735,60,2.92557
+Aula 305,astar,27.4735,29,2.74832
+Aula 304,dijkstra,15.9216,63,2.85464
+Aula 304,astar,15.9216,28,2.6878
+Of. de Economia,dijkstra,13.5107,67,2.88333
+Of. de Economia,astar,13.5107,25,2.6523
+Of. de Contabilidad,dijkstra,21.3962,73,2.93476
+Of. de Contabilidad,astar,21.3962,27,2.73728
+Of. de Administracion,dijkstra,26.1174,74,2.83125
+Of. de Administracion,astar,26.1174,29,2.38843
+Aula 302,dijkstra,30.6502,72,2.81875
+Aula 302,astar,30.6502,35,2.53312
+Aula 301,dijkstra,16.2354,65,2.66862
+Aula 301,astar,16.2354,40,2.68093
+Of. de Infraestructura,dijkstra,11.2631,65,2.78392
+Of. de Infraestructura,astar,11.2631,37,2.60059
+Comision de Fiscalizacion,dijkstra,4.98487,60,2.85092
+Comision de Fiscalizacion,astar,4.98487,42,2.9434

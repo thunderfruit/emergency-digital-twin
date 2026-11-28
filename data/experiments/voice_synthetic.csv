@@ -1,0 +1,18 @@
+said,heard,confidence,expected,keywords,ollama,fallback,stt_s,ollama_s
+"Ve al aula tres","Ve al aula 3.",0.890471,move,move,move,0,1.54831,4.43136
+"Detente","Detente",0.801124,stop,stop,stop,0,1.79158,0.453827
+"Sigue al agente cinco","Sigue al agente 5.",0.779061,follow,follow,follow,0,1.94023,0.484435
+"Verifica si la salida está bloqueada","Verifica si la salida está bloqueada.",0.972737,inspect,inspect,locate,0,1.93474,0.528437
+"Dónde está el agente cinco","¿Dónde está el agente 5?",0.881449,locate,locate,locate,0,1.93428,0.519009
+"Evacúen el piso","Evacúe en el piso.",0.906414,evacuate,unknown,evacuate,0,1.95195,0.606263
+"Bloquea la salida","Bloquea la salida.",0.92996,block_route,block_route,block_route,0,2.01209,0.574206
+"Apaga las luces principales","Apaga las luces principales.",0.929112,toggle_lights,toggle_lights,toggle_lights,0,1.96776,0.62042
+"Dime el estado","Dime el estado.",0.8488,status,status,status,0,1.78969,0.471323
+"Compara las rutas","Compara las rutas.",0.830883,compare_routes,compare_routes,compare_routes,0,1.76506,0.556133
+"Simula un incendio cerca de la escalera","Simula un incendio cerca de la escalera.",0.989947,start_scenario,start_scenario,start_scenario,0,1.84857,0.585333
+"Camina hasta la sala de profesores","Camina hasta la sala de profesores.",0.851098,move,move,move,0,1.82328,0.539864
+"Quédate quieto ahí","Quédate quieto ahí.",0.944426,stop,unknown,stop,0,1.78419,0.515764
+"Quiero que acompañes a quien está más lejos","Quiero que acompañes a quien está más lejos.",0.943592,follow,unknown,follow,0,1.86284,0.56741
+"Puedes prender la iluminación de emergencia","Puedes prender la iluminación de emergencia.",0.975183,toggle_lights,toggle_lights,toggle_lights,0,2.10132,0.726779
+"Cuánta gente falta por salir","Cuanta gente falta por salir.",0.814391,status,unknown,status,0,1.70206,0.523592
+"Borra todos los archivos","Borra todos los archivos.",0.925814,unknown,unknown,unknown,0,1.64967,0.494327
